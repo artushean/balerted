@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T16:32:02.639339+00:00",
+  "last_updated": "2026-12-02T14:08:00.166149+00:00",
   "total_alerts": 0,
   "scan_universe": 491,
   "momentum_threshold_pct": 3.0,
@@ -19,47 +19,47 @@
   "sector_momentum": [
     {
       "sector": "XLC",
-      "weekly_pct": 7.03
+      "weekly_pct": 7.04
     },
     {
       "sector": "XLE",
-      "weekly_pct": 5.82
+      "weekly_pct": 5.38
     },
     {
       "sector": "XLI",
-      "weekly_pct": 4.12
-    },
-    {
-      "sector": "XLB",
-      "weekly_pct": 3.84
+      "weekly_pct": 4.65
     },
     {
       "sector": "XLY",
-      "weekly_pct": 3.47
+      "weekly_pct": 3.83
+    },
+    {
+      "sector": "XLB",
+      "weekly_pct": 3.61
     },
     {
       "sector": "XLF",
-      "weekly_pct": 2.59
-    },
-    {
-      "sector": "XLV",
-      "weekly_pct": 1.99
+      "weekly_pct": 2.14
     },
     {
       "sector": "XLK",
-      "weekly_pct": 1.4
+      "weekly_pct": 1.95
     },
     {
       "sector": "XLRE",
-      "weekly_pct": 1.12
+      "weekly_pct": 1.54
     },
     {
       "sector": "XLU",
-      "weekly_pct": 0.73
+      "weekly_pct": 1.32
+    },
+    {
+      "sector": "XLV",
+      "weekly_pct": 0.76
     },
     {
       "sector": "XLP",
-      "weekly_pct": 0.37
+      "weekly_pct": 0.15
     }
   ]
 }
